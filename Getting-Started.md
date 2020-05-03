@@ -21,7 +21,6 @@ git clone https://github.com/jmgraeffe/monogame-3d-animation-tutorial.git
 3. have a look at the provided example project code ([`Game1.cs`](https://github.com/jmgraeffe/monogame-3d-animation-tutorial/blob/master/Game1.cs)), and copy over animation-related stuff to your code base
 
 ## Making compatible animations etc.
-
 Check out the links on the right side of this page. 
 
 This wiki might be extended in the future. If you want to contribute by yourself, feel free to do so!
