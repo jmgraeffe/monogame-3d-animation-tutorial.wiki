@@ -5,38 +5,19 @@ The following tutorials assume that you already installed the current [*MonoGame
 ```
 git clone https://github.com/jmgraeffe/monogame-3d-animation-tutorial.git
 ```
-2. go to `AetherAnimationExample` directory
-3. open the project with *Microsoft Visual Studio 2017* by double-clicking on the `AetherAnimationExample.csproj` file
-4. compile it, should work out of the box and will look like that:
+2. open the project with *Microsoft Visual Studio 2017* by double-clicking on the `AetherAnimationExample.csproj` file
+3. compile it, should work out of the box and will look like that:
 
+![AetherAnimationExample build](https://pic.jonni.it/AetherAnimationExample_2020-05-04_00-48-30.png)
 
-### Add *Aether.Animation* library to existing *MonoGame Windows/SharpDX* project
+## Add *Aether.Animation* library to existing *MonoGame Windows/SharpDX* project
+1. copy DLL files from `<this repo>/Aether.Extras/` folder somewhere to your project directory
+2. add `Aether.Animation.dll` as a reference to your *Microsoft Visual Studio 2017* project
 
+![](https://pic.jonni.it/2020-05-04_00-55-14.png)
+![](https://pic.jonni.it/devenv_2020-05-04_00-57-39.png)
+![](https://pic.jonni.it/devenv_2020-05-04_00-59-24.png)
 
+## Making compatible animations etc.
 
-
-A good start is to have a look at the examples. The respective instructions are differentiated with numbers 1 and 2:
-
-1. [original example from Aether.Extras repository](https://github.com/tainicom/Aether.Extras/tree/master/Samples/Animation)
-2. [minimal example from this repository](https://github.com/jmgraeffe/monogame-3d-animation-tutorial/tree/master/AetherAnimationExample) (could be useful if you don't have any existing game code yet)
-
-Clone the repositories to any directory with:
-
-1. `git clone https://github.com/tainicom/Aether.Extras.git`
-2. `git clone https://github.com/jmgraeffe/monogame-3d-animation-tutorial.git`
-
-Switch to the project directory of the actual example:
-
-1. located in `Aether.Extras/Samples/Animation`
-2. located in `AetherAnimationExample`
-
-Open the project with Visual Studio (in our case: *Visual Studio 2017 Community Edition*):
-
-1. double-click on `Samples.Animation.WINDOWS.MG.csproj`
-2. double-click on `TODO`
-
-Now, the references to the *Aether.Animation* (and maybe also *Aether.Shaders.InfiniteGrid*) are missing in Visual Studio which causes the program to not compile:
-
-![VS 2017: Missing References](https://pic.jonni.it/devenv_2020-05-01_16-47-58.png)
-
-For `Aether.Animation`, that is because the paths are 
+Check out the links on the right side of this page. It might be extended in the future. If you want to contribute by yourself, feel free to contact me!
