@@ -20,4 +20,6 @@ git clone https://github.com/jmgraeffe/monogame-3d-animation-tutorial.git
 
 ## Making compatible animations etc.
 
-Check out the links on the right side of this page. It might be extended in the future. If you want to contribute by yourself, feel free to contact me!
+Check out the links on the right side of this page. 
+
+This wiki might be extended in the future. If you want to contribute by yourself, feel free to do so!
